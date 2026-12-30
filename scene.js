@@ -343,7 +343,7 @@ function band(ac) {
   const ir = ac.createBuffer(2, sr * 2, sr)
   for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); let lp = 0; for (let i = 0; i < d.length; i++) { lp += ((R(1, -1)) - lp) * .35; d[i] = lp * exp(-i / sr * 3.2) } }
   rv.buffer = ir; wet.gain.value = .5; out.gain.value = .85
-  out.connect(cp); out.connect(rv).connect(wet).connect(cp); cp.connect(ac.destination)
+  out.connect(cp); out.connect(rv).connect(wet).connect(cp); const vol = ac.createGain(); vol.gain.value = .32; cp.connect(vol).connect(ac.destination)   // 기본 소리 크기
   const made = {}
   const string = m => made[m] ||= (() => {
     const f = 440 * 2 ** ((m - 69) / 12), n = Math.round(sr / f), len = floor(sr * 2.6), b = ac.createBuffer(1, len, sr), d = b.getChannelData(0)

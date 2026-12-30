@@ -1,0 +1,17 @@
+@font-face{font-family:Batang2027;font-weight:700;src:url(fonts/batang.woff2) format("woff2")}
+@font-face{font-family:Jua;font-weight:700;src:url(fonts/jua.woff2) format("woff2")}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:#16204a;overflow:hidden;color:#fffaf0;font-family:Batang2027,"AppleMyungjo",serif;font-weight:700;-webkit-text-size-adjust:100%}
+[data-v=friend] body{font-family:Jua,"Apple SD Gothic Neo",sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+h1,.msg{position:fixed;left:0;right:0;margin:0;text-align:center;pointer-events:none;word-break:keep-all}
+h1{top:6.5vh;font-size:min(13.6vw,8.2vh);line-height:1.22;letter-spacing:-.01em;text-shadow:0 .03em .1em #0b143c99,0 0 .6em #0b143c66}
+h1 small{display:block;font-size:.4em;line-height:1;margin-bottom:.75em;color:#ffdc96;letter-spacing:.04em}
+.msg{bottom:4.2vh;font-size:min(6.7vw,3.7vh);line-height:1.48;text-shadow:0 .05em .2em #06150fcc}
+.msg p{margin:0}
+.msg p+p{margin-top:.1em;color:#ffdc96}
+#go{position:fixed;left:50%;bottom:7vh;transform:translateX(-50%);font:inherit;font-size:min(6.4vw,3.4vh);white-space:nowrap;color:#4a1410;background:#ffd98c;border:0;border-radius:99px;padding:.8em 1.5em;cursor:pointer;box-shadow:0 .2em 1em #06150f88}
+#go:focus-visible,#snd:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#snd{position:fixed;right:12px;top:12px;font:inherit;font-size:15px;color:#fffaf0;background:#0b143c80;border:0;border-radius:99px;padding:12px 16px;cursor:pointer}
+@media(min-aspect-ratio:1/1){h1{top:4.5vh;font-size:8.6vh}h1 br,.msg br{display:none}.msg{font-size:3.7vh;bottom:3.4vh}#go{bottom:5vh}}
